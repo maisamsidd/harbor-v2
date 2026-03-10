@@ -1,0 +1,45 @@
+# Build output
+bin/
+build/
+dist/
+out/
+release/
+
+# Go build artifacts
+*.test
+*.out
+*.exe
+*.prof
+*.cover
+
+# Node modules (Harbor UI uses Node)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Docker artifacts
+*.tar
+*.img
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Test coverage
+coverage/
